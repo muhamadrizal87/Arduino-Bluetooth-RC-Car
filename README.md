@@ -1,50 +1,34 @@
-# 🏎️ Smart RC Sentinel-V1: Bluetooth Intelligence System
+# 🏎️ Arduino-Bluetooth-RC-Car: Smart Sentinel-V1
 
 ![GitHub top language](https://img.shields.io/github/languages/top/muhamadrizal87/Arduino-Bluetooth-RC-Car?color=blue&style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Early%20Version%20(v0.1)-orange?style=for-the-badge)
-![Community](https://img.shields.io/badge/Org-HMTI%20UNIPI-red?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Version%20(v0.2)-orange?style=for-the-badge)
+![Organization](https://img.shields.io/badge/Org-HMTI%20UNIPI-red?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-> **"A first step towards larger scale robotics."** > Proyek ini dikembangkan oleh **Muhamad Rizal Prasetyo**, Mahasiswa Teknik Informatika sekaligus pengurus **HMTI (Himpunan Mahasiswa Teknologi Informasi)**. Ini adalah basis sistem kendali robotika yang mengintegrasikan komunikasi nirkabel dengan manajemen daya PWM.
+> **"A foundational step toward large-scale service robotics."**
+> Proyek ini dikembangkan oleh **Muhamad Rizal Prasetyo**, Mahasiswa Teknologi Informasi sekaligus Wakil Ketua Himpunan **HMTI (Himpunan Mahasiswa Teknologi Informasi)** di UNIPI. Ini adalah sistem kendali robotika cerdas yang mengintegrasikan komunikasi nirkabel dengan manajemen pergerakan tingkat lanjut.
 
 ---
 
-## 🏗️ Status Proyek: Versi Awal (v0.1)
-📢 **Catatan Penting:** Repository ini berisi **Versi Prototipe Awal**. Pengembangan masih terus dilakukan (On-Going Development) untuk mencapai fungsionalitas penuh. Fokus saat ini adalah pada kestabilan navigasi dan logika *fail-safe*.
+## 🏗️ Project Status: Version 0.2 (Fluid Movement Update)
+📢 **Latest Update:** Kami telah memperbarui sistem navigasi dengan **Fluid Steering Logic**. Sekarang, robot dapat melakukan manuver belok melengkung (kombinasi perintah G, H, I, J) sehingga pergerakan jauh lebih dinamis, halus, dan tidak kaku.
 
 ---
 
 ## 🌟 Fitur Unggulan (The "TEKNOLOGIA" Specs)
 
-* **⚡ Precision Driving:** Menggunakan teknik *Pulse Width Modulation* (PWM) untuk kontrol akselerasi yang halus.
-* **🔊 Smart Safety System:** Pemicu otomatis **Buzzer Aktif** dan **LED Warning** saat posisi mundur (Reverse Mode).
-* **📱 Wireless Control:** Integrasi mulus dengan modul HC-05 untuk kendali jarak jauh melalui smartphone.
-* **🏗️ High Torque Management:** Konfigurasi Driver L298N yang dioptimalkan untuk menjaga torsi tetap stabil.
+* **⚡ Fluid Steering System:** Logika baru untuk gerakan melengkung (maju-kiri/kanan) secara simultan tanpa harus berhenti terlebih dahulu.
+* **🔊 Smart Safety System:** Pemicu otomatis **Buzzer Aktif** dan **LED Warning** (Lampu Merah) saat posisi mundur (*Reverse Mode*).
+* **📱 Wireless Ecosystem:** Integrasi modul Bluetooth HC-05 untuk kendali jarak jauh responsif via smartphone.
+* **🏗️ High Torque Management:** Konfigurasi Driver L298N yang dioptimalkan untuk menjaga torsi tetap stabil pada berbagai level kecepatan.
 
 ---
 
-## 🔌 Skema Koneksi
-| Komponen | Pin Arduino | Fungsi |
-| :--- | :---: | :--- |
-| **ENA & ENB** | `5` & `6` | Output PWM (Speed) |
-| **IN1 - IN4** | `7, 8, 9, 10` | Logika Arah Motor |
-| **Buzzer & LED** | `13` & `12` | Indikator Mundur |
-| **RXD & TXD** | `0` & `1` | Komunikasi Bluetooth |
-
----
-
-## 📈 Roadmap Pengembangan (The Vision)
-Sebagai bagian dari inovasi mahasiswa HMTI, proyek ini direncanakan untuk bertransformasi menjadi:
-- [ ] **Phase 2:** Integrasi ESP32-CAM untuk pemantauan visual real-time.
-- [ ] **Phase 3:** Pengembangan **The Sentinel Humanoid (150cm)** sebagai robot layanan pembawa baki.
-- [ ] **Phase 4:** Implementasi RFID Security System untuk kontrol akses logistik.
-
----
-
-## 👤 Developer & Contributor
-**Muhamad Rizal Prasetyo** *Mahasiswa Teknologi Informasi - Universitas Insan Pembangunan (UNIPI)*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/muhamadrizal) 
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat-square&logo=gmail)](mailto:mhmddrizal20@gmail.com)
-
----
-*Developed at Tim Motius Lab | HMTI UNIPI* 🚀
+## 📂 Repository Structure
+```text
+Arduino-Bluetooth-RC-Car/
+├── 📁 firmware/              # Arduino source code (.ino)
+├── 📁 docs/                  # Technical wiring diagrams & documentation
+├── 📄 .gitignore             # build file exclusions
+├── 📄 LICENSE                # MIT License
+└── 📄 README.md              # Main project overview
