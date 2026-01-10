@@ -1,0 +1,48 @@
+============================================================
+WIRING DIAGRAM: ARDUINO BLUETOOTH RC CAR (PHASE 1)
+Project: Smart RC Sentinel-V1
+Developer: Muhamad Rizal Prasetyo (HMTI UNIPI)
+Organization: Information Technology Students Association (HMTI)
+============================================================
+
+1. POWER SUPPLY & POWER MANAGEMENT
+------------------------------------------------------------
+* Battery (+) 9V/12V  --> L298N VCC/12V Pin
+* Battery (-) GND     --> L298N GND Pin & Arduino GND Pin (Common Ground)
+* L298N 5V Output     --> Arduino VIN Pin (Optional: for single power source)
+
+2. MOTOR DRIVER (L298N) TO ARDUINO CONNECTIONS
+------------------------------------------------------------
+* IN1 (L298N)         --> Arduino Digital Pin 5
+* IN2 (L298N)         --> Arduino Digital Pin 6
+* IN3 (L298N)         --> Arduino Digital Pin 7
+* IN4 (L298N)         --> Arduino Digital Pin 8
+* OUT1 & OUT2         --> Left DC Gearbox Motor
+* OUT3 & OUT4         --> Right DC Gearbox Motor
+
+3. BLUETOOTH MODULE (HC-05)
+------------------------------------------------------------
+* VCC                 --> Arduino 5V Pin
+* GND                 --> Arduino GND Pin
+* TXD (HC-05)         --> Arduino Pin 0 (RX)
+* RXD (HC-05)         --> Arduino Pin 1 (TX)
+
+4. PERIPHERALS & INDICATORS (LED & BUZZER)
+------------------------------------------------------------
+* Green LED (Anode)   --> Arduino Digital Pin 2 (+ 220 Ohm Resistor)
+* Red LED (Anode)     --> Arduino Digital Pin 3 (+ 220 Ohm Resistor)
+* Active Buzzer (+)   --> Arduino Digital Pin 4
+* Common Ground (-)   --> Arduino GND Pin
+
+5. TECHNICAL NOTES:
+------------------------------------------------------------
+* COMMON GROUND: Essential! Ensure all GND pins (Battery, L298N, Arduino, 
+  and LEDs) are tied together to a single ground rail.
+* UPLOAD SAFETY: Disconnect the Bluetooth RX/TX pins while uploading 
+  sketches to avoid serial communication conflicts.
+* VOLTAGE DROP: If using a 9V battery, ensure the L298N 5V jumper is 
+  engaged to provide logic power.
+
+============================================================
+Status: Verified & Operational (Firmware v0.2)
+============================================================
